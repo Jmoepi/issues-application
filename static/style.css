@@ -204,6 +204,28 @@ th {
     font-size: 0.9rem;
 }
 
+.issue-submitter {
+    min-width: 150px;
+}
+
+.submitter-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.submitter-name {
+    font-weight: 500;
+    color: #374151;
+    font-size: 0.875rem;
+}
+
+.submitter-email {
+    color: #6b7280;
+    font-size: 0.75rem;
+    word-break: break-all;
+}
+
 /* Status badges */
 .status-badge {
     padding: 0.25rem 0.75rem;
@@ -346,6 +368,83 @@ th {
     margin-top: auto;
 }
 
+/* Filter Styles */
+.filter-container {
+    background: white;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    border: 1px solid #e2e8f0;
+}
+
+.filter-form {
+    width: 100%;
+}
+
+.filter-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: end;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    min-width: 150px;
+    flex: 1;
+}
+
+.filter-group label {
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    color: #374151;
+    font-size: 0.875rem;
+}
+
+.filter-input,
+.filter-select {
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    background-color: white;
+}
+
+.filter-input:focus,
+.filter-select:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.filter-actions {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.btn-outline {
+    background: transparent;
+    color: #6b7280;
+    border: 1px solid #d1d5db;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.btn-outline:hover {
+    background-color: #f9fafb;
+    border-color: #9ca3af;
+    color: #374151;
+}
+
 /* Responsive design */
 @media (max-width: 768px) {
     .header .container {
@@ -371,6 +470,22 @@ th {
         min-width: 600px;
     }
     
+    .issue-submitter {
+        min-width: 120px;
+    }
+    
+    .submitter-info {
+        gap: 0.125rem;
+    }
+    
+    .submitter-name {
+        font-size: 0.8rem;
+    }
+    
+    .submitter-email {
+        font-size: 0.7rem;
+    }
+    
     .issue-actions {
         flex-direction: column;
         gap: 0.5rem;
@@ -387,6 +502,27 @@ th {
     }
     
     .btn {
+        width: 100%;
+        text-align: center;
+    }
+    
+    /* Filter mobile styles */
+    .filter-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .filter-group {
+        min-width: auto;
+    }
+    
+    .filter-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .filter-actions .btn,
+    .filter-actions .btn-outline {
         width: 100%;
         text-align: center;
     }
